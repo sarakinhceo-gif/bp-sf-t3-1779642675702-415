@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 (2/2) · sf-t3-1779642675702-415</title>
+  <meta name="description" content="sf-t3-1779642675702-415에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://sf-t3-1779642675702-415.maphoshirts.xyz/posts-2.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ *, *::before, *::after {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+ html {
+ scroll-behavior: smooth;
+ }
+ body {
+ font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+ background: #0a0e1a;
+ color: #e0e4f0;
+ line-height: 1.7;
+ min-height: 100vh;
+ }
+ .container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 24px;
+ }
+ header {
+ background: rgba(10, 14, 26, 0.95);
+ backdrop-filter: blur(20px);
+ border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+ position: fixed;
+ width: 100%;
+ top: 0;
+ z-index: 1000;
+ }
+ .header-inner {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ height: 72px;
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 24px;
+ }
+ .logo {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ text-decoration: none;
+ font-size: 1.4rem;
+ font-weight: 700;
+ color: #e0e4f0;
+ letter-spacing: -0.02em;
+ }
+ .logo span {
+ background: linear-gradient(135deg, #7c8fff, #a78bfa);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ background-clip: text;
+ }
+ nav {
+ display: flex;
+ align-items: center;
+ gap: 32px;
+ }
+ nav a {
+ color: #9ca3b8;
+ text-decoration: none;
+ font-size: 0.9rem;
+ font-weight: 500;
+ transition: color 0.3s ease;
+ letter-spacing: 0.02em;
+ }
+ nav a:hover {
+ color: #e0e4f0;
+ }
+ .nav-cta {
+ background: linear-gradient(135deg, #4f46e5, #7c3aed);
+ color: #fff !important;
+ padding: 10px 24px;
+ border-radius: 8px;
+ font-weight: 600;
+ transition: transform 0.2s ease, box-shadow 0.2s ease;
+ }
+ .nav-cta:hover {
+ transform: translateY(-1px);
+ box-shadow: 0 8px 24px rgba(79, 70, 229, 0.35);
+ }
+ .hamburger {
+ display: none;
+ flex-direction: column;
+ gap: 5px;
+ cursor: pointer;
+ background: none;
+ border: none;
+ padding: 8px;
+ }
+ .hamburger span {
+ width: 28px;
+ height: 2px;
+ background: #e0e4f0;
+ border-radius: 2px;
+ transition: all 0.3s ease;
+ }
+ .mobile-menu {
+ display: none;
+ position: fixed;
+ top: 72px;
+ left: 0;
+ right: 0;
+ background: rgba(10, 14, 26, 0.98);
+ backdrop-filter: blur(20px);
+ padding: 24px;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+ z-index: 999;
+ }
+ .mobile-menu a {
+ display: block;
+ color: #9ca3b8;
+ text-decoration: none;
+ padding: 14px 0;
+ font-size: 1rem;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+ }
+ .mobile-menu a:last-child {
+ border-bottom: none;
+ }
+ .mobile-menu .nav-cta {
+ display: inline-block;
+ margin-top: 16px;
+ text-align: center;
+ }
+ @media (max-width: 768px) {
+ nav {
+ display: none;
+ }
+ .hamburger {
+ display: flex;
+ }
+ .mobile-menu.active {
+ display: block;
+ }
+ }
+
+ /* Hero Section */
+ .info-hero {
+ padding: 140px 0 80px;
+ text-align: center;
+ background: radial-gradient(ellipse at 50% 20%, rgba(79, 70, 229, 0.08), transparent 60%);
+ }
+ .info-hero h1 {
+ font-size: 3rem;
+ font-weight: 800;
+ line-height: 1.2;
+ margin-bottom: 20px;
+ background: linear-gradient(135deg, #e0e4f0, #a78bfa);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ background-clip: text;
+ }
+ .info-hero p {
+ font-size: 1.15rem;
+ color: #9ca3b8;
+ max-width: 720px;
+ margin: 0 auto 32px;
+ }
+ .info-hero .badge {
+ display: inline-block;
+ background: rgba(79, 70, 229, 0.15);
+ border: 1px solid rgba(79, 70, 229, 0.3);
+ color: #a78bfa;
+ padding: 6px 18px;
+ border-radius: 100px;
+ font-size: 0.85rem;
+ font-weight: 600;
+ letter-spacing: 0.04em;
+ }
+
+ /* Section */
+ section {
+ padding: 80px 0;
+ }
+ .section-title {
+ font-size: 2rem;
+ font-weight: 700;
+ margin-bottom: 16px;
+ color: #e0e4f0;
+ }
+ .section-subtitle {
+ color: #9ca3b8;
+ font-size: 1.05rem;
+ margin-bottom: 48px;
+ max-width: 640px;
+ }
+
+ /* Process Grid */
+ .process-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+ gap: 28px;
+ }
+ .process-card {
+ background: rgba(255, 255, 255, 0.03);
+ border: 1px solid rgba(255, 255, 255, 0.06);
+ border-radius: 16px;
+ padding: 32px 24px;
+ transition: border-color 0.3s ease, transform 0.2s ease;
+ }
+ .process-card:hover {
+ border-color: rgba(79, 70, 229, 0.4);
+ transform: translateY(-4px);
+ }
+ .process-card .step {
+ font-size: 0.8rem;
+ font-weight: 700;
+ color: #7c8fff;
+ letter-spacing: 0.08em;
+ text-transform: uppercase;
+ margin-bottom: 12px;
+ }
+ .process-card h3 {
+ font-size: 1.2rem;
+ font-weight: 600;
+ margin-bottom: 10px;
+ color: #e0e4f0;
+ }
+ .process-card p {
+ color: #9ca3b8;
+ font-size: 0.95rem;
+ }
+
+ /* Data Table */
+ .data-table-wrap {
+ background: rgba(255, 255, 255, 0.03);
+ border: 1px solid rgba(255, 255, 255, 0.06);
+ border-radius: 16px;
+ overflow: hidden;
+ }
+ .data-table {
+ width: 100%;
+ border-collapse: collapse;
+ }
+ .data-table th {
+ background: rgba(79, 70, 229, 0.1);
+ padding: 16px 20px;
+ text-align: left;
+ font-weight: 600;
+ color: #a78bfa;
+ font-size: 0.9rem;
+ letter-spacing: 0.03em;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+ }
+ .data-table td {
+ padding: 16px 20px;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+ color: #c8cce0;
+ font-size: 0.95rem;
+ }
+ .data-table tr:last-child td {
+ border-bottom: none;
+ }
+ .data-table .highlight {
+ color: #a78bfa;
+ font-weight: 600;
+ }
+
+ /* FAQ */
+ .faq-list {
+ display: flex;
+ flex-direction: column;
+ gap: 16px;
+ }
+ .faq-item {
+ background: rgba(255, 255, 255, 0.03);
+ border: 1px solid rgba(255, 255, 255, 0.06);
+ border-radius: 12px;
+ padding: 24px 28px;
+ transition: border-color 0.3s ease;
+ }
+ .faq-item:hover {
+ border-color: rgba(79, 70, 229, 0.3);
+ }
+ .faq-item h4 {
+ font-size: 1.05rem;
+ font-weight: 600;
+ color: #e0e4f0;
+ margin-bottom: 8px;
+ }
+ .faq-item p {
+ color: #9ca3b8;
+ font-size: 0.95rem;
+ }
+
+ /* Team */
+ .team-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 24px;
+ }
+ .team-card {
+ background: rgba(255, 255, 255, 0.03);
+ border: 1px solid rgba(255, 255, 255, 0.06);
+ border-radius: 14px;
+ padding: 28px 20px;
+ text-align: center;
+ }
+ .team-card .avatar {
+ width: 72px;
+ height: 72px;
+ border-radius: 50%;
+ background: linear-gradient(135deg, #4f46e5, #7c3aed);
+ margin: 0 auto 16px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.8rem;
+ font-weight: 700;
+ color: #fff;
+ }
+ .team-card h4 {
+ font-size: 1.05rem;
+ font-weight: 600;
+ color: #e0e4f0;
+ }
+ .team-card .role {
+ color: #7c8fff;
+ font-size: 0.85rem;
+ margin-top: 4px;
+ }
+ .team-card p {
+ color: #9ca3b8;
+ font-size: 0.9rem;
+ margin-top: 12px;
+ }
+
+ /* Footer */
+ footer {
+ border-top: 1px solid rgba(255, 255, 255, 0.06);
+ padding: 48px 0;
+ text-align: center;
+ color: #6b7280;
+ font-size: 0.9rem;
+ }
+ footer a {
+ color: #9ca3b8;
+ text-decoration: none;
+ }
+ </style>
+  <meta property="og:title" content="글 목록 (2/2) · sf-t3-1779642675702-415">
+  <meta property="og:description" content="sf-t3-1779642675702-415에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://sf-t3-1779642675702-415.maphoshirts.xyz/posts-2.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <div class="header-inner">
+ <a href="/" class="logo">
+ <span>◆</span> 마포백링크
+ </a>
+ <nav>
+ <a href="/">홈</a>
+ <a href="/info">정보</a>
+ <a href="/pricing">가격</a>
+ <a href="/case">사례</a>
+ 
+ </nav>
+ <button class="hamburger" aria-label="메뉴 열기">
+ 
+ 
+ 
+ </button>
+ </div>
+ <div class="mobile-menu">
+ <a href="/">홈</a>
+ <a href="/info">정보</a>
+ <a href="/pricing">가격</a>
+ <a href="/case">사례</a>
+ 
+ </div>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 33개 · 2/2 페이지</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260721-0225.html">백링크 대행 사이트 관련 마포 코인노래방 방음 시설 비교 가이드 살펴보기</a>
+        <p class="post-item__summary">최근 디지털 마케팅 영역에서 백링크 대행 사이트 활용이 논의되는 것처럼, 오프라인 공간에서도 철저한 사전 검토가 필요합니다. 특히 소음 민감도가 높은 도심 지역에서 코인노래방을 이용할 때 벽체 구조</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0331.html">백링크 대행 사이트가 알려주는 합정 셔츠룸 추천정보 가이드</a>
+        <p class="post-item__summary">좋은 공간을 결정짓는 요소는 시설의 수준, 친절한 응대, 그리고 함께하는 사람들의 조화입니다. 백링크 대행 사이트 데이터를 분석하다 보면 정보의 가치만큼이나 장소를 찾는 안목도 중요함을 깨닫게 됩니</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0332.html">백링크 대행 사이트가 비교한 공덕 가라오케 추천정보 분석</a>
+        <p class="post-item__summary">여러분은 평소 회식이나 개인적인 모임 장소를 정할 때 무엇을 가장 우선순위에 두시나요. 백링크 대행 사이트를 운영하면서 느낀 것은 무수한 정보들 사이에서도 정작 진짜 필요한 가치를 선별해내는 힘이 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0333.html">백링크 대행 사이트 관련 정보를 활용한 상수 마사지 추천정보 안내</a>
+        <p class="post-item__summary">디지털 마케팅 업계에서 백링크 대행 사이트 분석 데이터를 참고하듯, 지역 기반의 서비스 선정에도 명확한 검증 과정이 필요합니다. 상수 인근에서 만족스러운 마사지 샵을 찾으려면 무작정 방문하기보다 정</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0334.html">백링크 대행 사이트 비교처럼 신중한 망원 노래방 추천정보 비교</a>
+        <p class="post-item__summary">마치 백링크 대행 사이트의 성과 지표를 대조하듯, 망원 일대의 노래방을 선정할 때도 서로 다른 두 가지 유형을 비교하는 것이 좋습니다. 일반적으로 정찰제를 운영하는 곳과 시간제 서비스를 유동적으로 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0335.html">백링크 대행 사이트 이용자처럼 홍대 노래방 추천정보 확인하기</a>
+        <p class="post-item__summary">많은 이들이 백링크 대행 사이트를 이용하다 보면 효율적인 결과를 얻지 못하고 시간만 허비하는 경우가 있습니다. 홍대 지역에서 노래방을 예약할 때도 이와 비슷하게 실패하는 지점이 분명히 존재합니다. </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0336.html">백링크 대행 사이트 검색처럼 공덕 셔츠룸 추천정보 파악하기</a>
+        <p class="post-item__summary">정보가 넘쳐나는 시대에 백링크 대행 사이트를 찾아보듯, 공덕 지역의 셔츠룸 정보를 구할 때도 자신만의 체크리스트가 필요합니다. 무분별한 광고성 글에 휘둘리지 않고 스스로 검증하는 태도가 중요하기 때</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0337.html">백링크 대행 사이트 이용자들을 위한 연남 유흥 추천정보 가이드</a>
+        <p class="post-item__summary">친구들과 연남동 골목을 걷다 보면 목적지 없이 방황하게 되는 경우가 많습니다. 특히 디지털 마케팅을 위해 백링크 대행 사이트 정보를 찾던 분들이라면 더욱 꼼꼼하게 장소를 고르는 경향이 있죠. 명확한</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0338.html">백링크 대행 사이트 관련 마곡 가라오케 추천정보 분석</a>
+        <p class="post-item__summary">많은 분이 업무 효율을 높이기 위해 백링크 대행 사이트 등을 알아보곤 하지만, 마곡 가라오케 역시 무조건 비쌀 것이라는 오해를 가지고 있습니다. 사실 적절한 시간대를 활용하면 합리적인 비용으로 서비</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0339.html">백링크 대행 사이트가 전하는 마곡 유흥 추천정보와 인원 구성</a>
+        <p class="post-item__summary">성공적인 모임을 위해서는 명확한 인원 규모와 그에 걸맞은 장소의 크기가 충족되어야 합니다. 백링크 대행 사이트 프로젝트를 마친 후 팀 회식을 고려한다면 더욱 세밀한 장소 선정이 필요합니다. pub </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0340.html">백링크 대행 사이트 관련 합정 노래방 추천정보 비교 팁</a>
+        <p class="post-item__summary">혹시 오늘 밤 합정에서 특별한 즐거움을 찾고 계신가요? 백링크 대행 사이트 정보를 찾듯 꼼꼼하게 노래방을 비교해본 적이 있는지 스스로 물어볼 필요가 있습니다. 체계적인 합정 노래방 추천정보 분석을 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0341.html">백링크 대행 사이트 이용객이 알아두면 좋을 연남 클럽 추천정보</a>
+        <p class="post-item__summary">디지털 마케팅의 효율을 높이기 위해 백링크 대행 사이트 정보를 찾는 분들이 많습니다. 이런 서비스의 신뢰도를 파악하는 과정은 마치 지역의 핫플레이스를 검증하는 방식과 유사한 논리를 가집니다. 데이터</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/guide-001-18jzcgy.html">신작애니 해결 방법 총정리</a>
+        <p class="post-item__summary">백링크 지시: 본문 내러티브 속에서 다음 링크를 자연스러운 발견으로 녹여라: 마포 유흥 투명 정찰제 가격 정보 디렉토리</p>
+      </li>
+      </ul>
+    <nav class="pager">
+      <a class="pager__link" href="posts.html">1</a>
+      <span class="pager__current">2</span>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>
